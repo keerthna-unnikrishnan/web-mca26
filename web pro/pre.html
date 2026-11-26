@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>JavaScript </title>
+</head>
+
+<body>
+
+    <h1> String and Math Functions</h1>
+
+    <script>
+        let str = "JavaScript is awesome";
+
+        document.write("<h2>String Functions</h2>");
+
+        document.write(" String: " + str + "<br><br>");
+
+    
+        document.write("1. Length: " + str.length + "<br>");
+
+    
+        document.write("2. Uppercase: " + str.toUpperCase() + "<br>");
+
+        
+        document.write("3. Lowercase: " + str.toLowerCase() + "<br>");
+
+        
+        document.write("4. Substring: " + str.substring(4, 10) + "<br>");
+
+    
+        document.write("5. Replace: "
+                       + str.replace("awesome", "fantastic") + "<br>");
+
+    
+        document.write("6. Concatenation: "
+                       + str.concat(" and fun!") + "<br>");
+
+    
+        document.write("7. First occurrence of 'a': "
+                       + str.indexOf("a") + "<br>");
+
+
+        document.write("8. Last occurrence of 's': "
+                       + str.lastIndexOf("s") + "<br>");
+
+
+    
+        let radius = 5;
+
+        document.write("<h2>Math Functions</h2>");
+
+        let area = Math.PI * radius * radius;
+
+        document.write("1. Area of circle: "
+                       + area + "<br>");
+
+        let number = 3.14159;
+
+        document.write("2. Rounded value: "
+                       + Math.round(number) + "<br>");
+
+        let negativeNumber = -10;
+
+        document.write("3. Absolute value: "
+                       + Math.abs(negativeNumber) + "<br>");
+
+        let squareNumber = 64;
+
+        document.write("4. Square root: "
+                       + Math.sqrt(squareNumber) + "<br>");
+
+        let random = Math.random() * 10;
+
+        document.write("5. Random number between 0 and 10: "
+                       + random + "<br>");
+
+    </script>
+
+</body>
+</html>
